@@ -129,33 +129,6 @@ An interactive mortgage calculator that estimates monthly loan payments for a se
 
 ---
 
-## 📁 Project Structure
-
-```text
-ESTATE/
-│
-├── index.html
-├── properties.html
-├── property-details.html
-├── style.css
-├── script.js
-└── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-1. Clone or download this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` in your browser.
-4. Alternatively, use the Live Server extension in VS Code.
-5. Explore the website and test its interactive features.
-
-No backend setup or database configuration is required.
-
----
-
 ## ⚙️ Functionality & Limitations
 
 ESTATE. is a frontend demonstration project.
@@ -171,18 +144,3 @@ ESTATE. is a frontend demonstration project.
 - Agent management and real property inquiry processing are not connected to a live backend.
 
 ---
-
-## 🎯 Project Purpose
-
-This project was developed as a portfolio project to demonstrate frontend web development skills, responsive website design, JavaScript functionality, DOM manipulation, browser storage, input validation, and interactive user interface development.
-
----
-
-## 👩‍💻 Developer
-
-Developed as a frontend web development portfolio project.
-
-**ESTATE. — Discover Spaces. Find Your Place.**
-
-
-**ESTATE. — Discover Spaces. Find Your Place.**
