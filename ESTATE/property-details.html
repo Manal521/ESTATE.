@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore property details with ESTATE.">
+    <meta name="theme-color" content="#0b1424">
+    <title>Property Details | ESTATE.</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230b1424'/%3E%3Ctext%20x='27'%20y='46'%20text-anchor='middle'%20font-family='Georgia,serif'%20font-size='42'%20font-weight='700'%20fill='white'%3EE%3C/text%3E%3Ccircle%20cx='46'%20cy='42'%20r='4.5'%20fill='%232f6bff'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="logo">ESTATE<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="properties.html" class="active">Properties</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="properties.html?saved=1" class="nav-saved">♥ Saved <b data-fav-count>0</b></a>
+            <a href="index.html#contact" class="nav-contact">Get in Touch ↗</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="details-page">
+
+        <div class="details-top">
+            <a href="properties.html" class="back-link">← Back to Properties</a>
+            <span class="details-reference">PROPERTY DETAILS</span>
+        </div>
+
+        <section class="details-heading">
+            <div>
+                <span class="eyebrow">EXCLUSIVE PROPERTY</span>
+                <h1 id="detailTitle">The Modern Residence</h1>
+                <p id="detailLocation">Karachi, Pakistan</p>
+            </div>
+
+            <div class="details-price-wrap">
+                <span>Asking Price</span>
+                <h2 id="detailPrice">PKR 4.5 Crore</h2>
+                <span id="detailStatus" class="status-label">For Sale</span>
+            </div>
+        </section>
+
+        <section class="details-gallery" id="detailGallery">
+            <img id="detailImage" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85" alt="Property exterior">
+            <button class="favorite-btn save-btn" id="detailFav" data-id="1" aria-label="Add to favourites" aria-pressed="false">♡</button>
+        </section>
+
+        <section class="details-content">
+            <div class="details-primary">
+
+                <div class="property-specs" id="detailSpecs">
+                    <div><strong id="detailBeds">3</strong><span>Bedrooms</span></div>
+                    <div><strong id="detailBaths">3</strong><span>Bathrooms</span></div>
+                    <div><strong id="detailArea">2,400</strong><span>Square Feet</span></div>
+                    <div><strong id="detailType">House</strong><span>Property Type</span></div>
+                </div>
+
+                <div class="detail-section">
+                    <span class="eyebrow">OVERVIEW</span>
+                    <h2>About This Property</h2>
+                    <p id="detailDescription">Loading property details…</p>
+                </div>
+
+                <div class="detail-section" id="detailFeatures">
+                    <span class="eyebrow">PROPERTY FEATURES</span>
+                    <h2>What This Property Offers</h2>
+                    <div class="amenities-grid" id="detailAmenities"></div>
+                </div>
+
+                <div class="detail-section mortgage-section" id="mortgageSection">
+                    <span class="eyebrow">FINANCIAL PLANNING</span>
+                    <h2>Mortgage Calculator</h2>
+                    <p>Estimate your monthly loan payment. Enter your details and press the button to calculate.</p>
+
+                    <div class="mortgage-grid">
+                        <label>
+                            Property Price (PKR)
+                            <input type="number" id="propertyPrice" value="45000000" min="1" inputmode="numeric" readonly>
+                            <small class="field-hint">Fixed to the listed price</small>
+                        </label>
+                        <label>
+                            Down Payment (PKR)
+                            <input type="number" id="downPayment" value="9000000" min="0" inputmode="numeric">
+                            <small class="field-hint" id="downHint"></small>
+                        </label>
+                        <label>
+                            Annual Interest Rate (%)
+                            <input type="number" id="interestRate" value="12" min="1" max="30" step="0.1" inputmode="decimal">
+                            <small class="field-hint">Allowed: 1% to 30%</small>
+                        </label>
+                        <label>
+                            Loan Duration (Years)
+                            <input type="number" id="loanYears" value="20" min="1" max="30" step="1" inputmode="numeric">
+                            <small class="field-hint">Allowed: 1 to 30 years</small>
+                        </label>
+                    </div>
+
+                    <button type="button" class="btn-primary" id="calculateMortgage">Calculate Monthly Payment</button>
+                    <div class="mortgage-result" id="monthlyPayment" aria-live="polite">
+                        Enter your details to calculate your estimated payment.
+                    </div>
+                    <p class="calculator-note">Demo limits only. This is an illustrative estimate, not a bank financing offer or an eligibility check.</p>
+                </div>
+
+            </div>
+
+            <aside class="details-sidebar">
+                <div class="agent-card">
+                    <span class="eyebrow">INTERESTED?</span>
+                    <h3>Make This Property Yours.</h3>
+                    <p>Contact our team to discuss this property and arrange a viewing.</p>
+                    <a href="index.html#contact" class="btn-light" id="detailContact">Contact Our Team ↗</a>
+                    <a href="#mortgageSection" class="btn-outline" id="mortgageJump">Calculate Mortgage ↓</a>
+                    <a href="properties.html" class="btn-outline">Explore More Properties</a>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div>
+                <a href="index.html" class="logo">ESTATE<span>.</span></a>
+                <p>Discover spaces. Find possibilities.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 ESTATE. All rights reserved.</span>
+            <span>DESIGNED FOR BETTER LIVING.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
